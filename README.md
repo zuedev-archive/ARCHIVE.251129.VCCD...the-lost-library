@@ -1,27 +1,51 @@
 # The Lost Library
 
-> A collection of fictional works written by zuedev
+> A living archive of writings, memories, and embodied truths
 
-This repository contains a variety of fictional works, including short stories, novellas, and novels, all authored by zuedev. The works span multiple genres, including fantasy, science fiction, mystery, and horror.
+This repository houses narrative and conceptual artifacts spanning genres (fantasy, science fiction, mystery, horror, and beyond) and modes of preservation. Entries now take one of three forms: books, yarns, or obsidian tablets.
 
 ## Abstract
 
-The Lost Library is an ancient repository of knowledge and stories, hidden away from the world. It is said to contain works that have been lost to time, waiting to be rediscovered by those who seek them out. The exact location of The Lost Library is unknown and is rumored to change over time, making it a mysterious and elusive destination for adventurers and scholars alike.
+The Lost Library is an ancient, shifting repository. Its shelves do not merely store texts—they cradle experiences and crystallized truths. The location of the Library drifts, revealing itself only to the intent. Within, three kinds of entries await discovery:
 
-Each work within The Lost Library is a gateway to a different world, filled with unique characters, settings, and plots. Instead of books and tomes, each entry is preserved as a bundle of yarn that, when unraveled, reveals the story within using a magical [spindle](enter-the-library/meta-isle/about-the-lost-library/items/spindle/README.md).
+- Books: Conventional written works—stories, treatises, collections—authored by a person and readable as you would in any library.
+- Yarns: Bundled memories taken from a person's lived experience. A yarn must be carefully unraveled using the magical [spindle](enter-the-library/meta-isle/about-the-lost-library/items/spindle/README.md); in the retelling, the memory reconstitutes as narrative.
+- Obsidian Tablets: Physical manifestations of defined truths or core concepts (e.g., the idea of food itself). They function like a living wiki: stable in definition, yet expandable at the edges as understanding deepens.
+
+Authorship and origin differ by form:
+
+- A book is written by a person.
+- A yarn originates from a person's memory (the spindle enables its retelling).
+- An obsidian tablet embodies a truth—its “author” is the shared consensus reality made tangible.
 
 ## Structure
 
-The repository is organized into the following main directories:
+The high‑level organizational model:
 
 ```
 - enter-the-library/
-    - [isles]/
+    - [book-isles]/
+        - [shelves]/
+            - [books]/
+    - [yarn-isles]/
         - [shelves]/
             - [yarns]/
+    - tablet-hall/
+        - [obsidian-tablets]/
 ```
 
-- `enter-the-library/`: The main entry point to The Lost Library, acting as a gateway to the various isles.
-- `[isles]/`: Each isle represents a different genre or theme of fictional works.
-- `[shelves]/`: Within each isle, shelves categorize the works further, often by sub-genre or author.
-- `[yarns]/`: The individual fictional works, each represented as a yarn that can be unraveled to reveal the story.
+- `enter-the-library/`: Entry gateway into the Library.
+- `[book-isles]/`: Dedicated isles housing written works, each isle representing a genre or theme.
+  - `[shelves]/`: Sub-categorization within a book isle (e.g., by sub-genre or collection).
+    - `[books]/`: Individual authored works.
+- `[yarn-isles]/`: Dedicated isles for memory bundles, organized by thematic or experiential domain.
+  - `[shelves]/`: Further grouping of related memories.
+    - `[yarns]/`: Individual memory bundles requiring the spindle to retell.
+- `tablet-hall/`: A special section outside the isle system where obsidian tablets reside.
+  - `[obsidian-tablets]/`: Conceptual truth tablets—each embodying a core idea or definition.
+
+Not all physical directories may yet exist; some forms manifest only when their first entry is placed.
+
+## Purpose
+
+By distinguishing between authored narrative (books), experiential memory (yarns), and conceptual definition (obsidian tablets), The Lost Library separates creation, recollection, and embodiment—inviting different modes of exploration and contribution.
