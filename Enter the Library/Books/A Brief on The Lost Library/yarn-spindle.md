@@ -1,4 +1,4 @@
-# The Spindle
+# Yarn Spindle
 
 This artifact treats memory as a textile. It is a small, handheld spindle carved from bone or pale wood, appealing to the idea that our lives are a "tapestry" of events.
 
@@ -20,11 +20,11 @@ It is a physical process. Reviewing a yarn requires careful "unwinding." If a me
 
 ## Library Context
 
-The spindle is essential for accessing **yarns** in The Lost Library. Unlike **books** (which are read conventionally) or **obsidian tablets** (which embody fixed conceptual truths), yarns originate from personal memory and require the spindle's mediation to be experienced.
+The spindle is essential for accessing **yarns** in The Lost Library. Unlike **books** (which are read conventionally) or **fractal geodes** (which embody fixed conceptual truths), yarns originate from personal memory and require the spindle's mediation to be experienced.
 
 - **Books**: Written works authored by a person—no spindle needed.
 - **Yarns**: Memory bundles from a person's experience—spindle required for retelling.
-- **Obsidian Tablets**: Embodied truths and core concepts—exist independently of both author and spindle.
+- **Fractal Geodes**: Embodied truths and core concepts—exist independently of both author and spindle.
 
 ## Design Rationale
 
