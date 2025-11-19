@@ -30,8 +30,9 @@ The high‑level organizational model:
     - [yarn-isles]/
         - [shelves]/
             - [yarns]/
-    - tablet-hall/
-        - [obsidian-tablets]/
+    - the-quarry-of-knowledge/
+        - [veins]/
+            - [obsidian-tablets]/
 ```
 
 - `enter-the-library/`: Entry gateway into the Library.
@@ -41,8 +42,9 @@ The high‑level organizational model:
 - `[yarn-isles]/`: Dedicated isles for memory bundles, organized by thematic or experiential domain.
   - `[shelves]/`: Further grouping of related memories.
     - `[yarns]/`: Individual memory bundles requiring the spindle to retell.
-- `tablet-hall/`: A special section outside the isle system where obsidian tablets reside.
-  - `[obsidian-tablets]/`: Conceptual truth tablets—each embodying a core idea or definition.
+- `the-quarry-of-knowledge/`: A special section outside the isle system where obsidian tablets reside.
+  - `[veins]/`: Groupings of related obsidian tablets by conceptual domain.
+    - `[obsidian-tablets]/`: Conceptual truth tablets—each embodying a core idea or definition.
 
 Not all physical directories may yet exist; some forms manifest only when their first entry is placed.
 
