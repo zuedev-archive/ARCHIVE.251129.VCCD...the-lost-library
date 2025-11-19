@@ -2,11 +2,11 @@
 
 This artifact treats memory as a textile. It is a small, handheld spindle carved from bone or pale wood. It appeals to the idea that our lives are a "tapestry" of events.
 
-## How it stores
+## How It Stores
 
 The user places the tip of the spindle against their heart or head. As they pull it away, a gossamer thread extracts with it. The user spins the spindle, winding the memory-thread into a tight ball. These balls of thread are stored on a rack, looking like complex balls of yarn.
 
-## How it is reviewed
+## How It Is Reviewed
 
 To view the memory, the user must thread the strand into a specialized needle or loom. As they run the thread through their fingers, they experience the memory through tactile sensation and emotion first, followed by visuals.
 
